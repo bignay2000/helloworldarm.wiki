@@ -18,18 +18,18 @@
             1. Reinsert SD card into your computer
             1. Create and empty **SSH** card  
             1. Create **wpa_supplicant.conf** on the micro sd card
-country=US
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
+c`ountry=US`
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+`update_config=1`
 
-network={
- ssid="HIVEPIWIFI"
- scan_ssid=1
- psk="HIVEPIWIFIPASSWORD"
- key_mgmt=WPA-PSK
-}
+`network={`
+ `ssid="HIVEPIWIFI"`
+ `scan_ssid=1`
+ `psk="HIVEPIWIFIPASSWORD"`
+ `key_mgmt=WPA-PSK`
+`}`
     1. Add USB Ethernet to your Raspberry PI
-        1. https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a
+        1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
         1. vi config.txt 
 dtoverlay=dwc2 on a new line, then save the file.
 ii.	open up the cmdline.txt. Be careful with this file, it is very picky with its formatting! Each parameter is seperated by a single space (it does not use newlines). Insert modules-load=dwc2,g_ether after rootwait. 
