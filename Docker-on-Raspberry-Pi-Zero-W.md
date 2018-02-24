@@ -18,16 +18,16 @@
             1. Reinsert SD card into your computer
             1. Create and empty **SSH** file  
             1. Create **wpa_supplicant.conf** on the Micro SD card
-`country=US`
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
-`update_config=1`
+> country=US
+> ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+> update_config=1
 
-`network={`
- `ssid="HIVEPIWIFI"`
- `scan_ssid=1`
- `psk="HIVEPIWIFIPASSWORD"`
- `key_mgmt=WPA-PSK`
-`}`
+> network={
+>  ssid="HIVEPIWIFI"
+>  scan_ssid=1
+>  psk="HIVEPIWIFIPASSWORD"
+>  key_mgmt=WPA-PSK
+> }
 
     1. Add USB Ethernet to your Raspberry Pi
         1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
