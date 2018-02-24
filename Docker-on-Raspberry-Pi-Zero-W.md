@@ -17,8 +17,7 @@
         1. https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet
             1. Reinsert SD card into your computer
             1. Create and empty **SSH** file  
-            1. Create **wpa_supplicant.conf** on the Micro SD card
-> country=US
+            1. Create **wpa_supplicant.conf** on the Micro SD card> country=US
 > ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 > update_config=1
 
