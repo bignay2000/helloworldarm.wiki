@@ -18,7 +18,7 @@
             1. Reinsert SD card into your computer
             1. Create and empty **SSH** card  
             1. Create **wpa_supplicant.conf** on the micro sd card
-c`ountry=US`
+`country=US`
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
 `update_config=1`
 
