@@ -84,8 +84,8 @@
 1. Initialize Docker SWARM
        1. `docker swarm init`
 1. Deploy Helloworldarm Load Balanced Cluster
-    1. git clone https://github.com/bignay2000/helloworldarm.git
-    1. cd helloworldarm
-    1. docker stack deploy -c docker-compose.yml helloworld
-1. View helloworld in your webbroswer
+    1. `git clone https://github.com/bignay2000/helloworldarm.git`
+    1. `cd helloworldarm`
+    1. `docker stack deploy -c docker-compose.yml helloworld`
+1. View helloworld in your web browser
    1. http://raspberrypi.local
