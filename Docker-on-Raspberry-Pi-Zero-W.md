@@ -32,13 +32,13 @@ c`ountry=US`
         1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
         1. vi config.txt 
 dtoverlay=dwc2 on a new line, then save the file.
-ii.	open up the cmdline.txt. Be careful with this file, it is very picky with its formatting! Each parameter is seperated by a single space (it does not use newlines). Insert modules-load=dwc2,g_ether after rootwait. 
-4.	Power on the Raspberry Pi
-a.	Put the micro SD card into the PI zero
+    1. open up the cmdline.txt. Be careful with this file, it is very picky with its formatting! Each parameter is seperated by a single space (it does not use newlines). Insert modules-load=dwc2,g_ether after rootwait. 
+1. Power on the Raspberry Pi
+    1. Put the micro SD card into the PI zero
 b.	Put the Pi Zero into the its case
 c.	Connect the Micro USB cable and power block
 d.	Plug the raspberry pi into the wall outlet
-5.	Log into your Raspberry Pi
+1. Log into your Raspberry Pi
 a.	Connect your laptop to the wifi network
 b.	Log into your raspberry pi via "ssh pi@raspberrypi" from your favorite terminal such as Putty
 i.	Username:	pi
@@ -46,7 +46,7 @@ ii.	Password:        raspberry
 iii.	Hostname:	raspberrypi.local
 c.	Let's confirm the Raspberry Pi is online
 i.	ping -c 4 www.google.com
-6.	Let's add software to the Raspberry Pi Zero W
+1. Let's add software to the Raspberry Pi Zero W
 a.	Switch user to root for software installation
 sudo -i
 b.	Update the aptitude software repository
@@ -71,7 +71,7 @@ j.	Confirm docker version
 docker --version
 k.	Confirm docker-compose version
 docker-compose --version
-7.	Update the hostname and loopback adapter so your pi is unique on the network
+1. Update the hostname and loopback adapter so your pi is unique on the network
 a.	Switch user to root for software installation
 sudo -i
 b.	Edit Hostname
@@ -80,9 +80,9 @@ c.	Edit Hosts
 vi /etc/hosts
 d.	Reboot the Raspberry Pi (90 seconds)
 reboot
-8.	Initialize Docker SWARM
+1. Initialize Docker SWARM
 docker swarm init
-9.	Deploy Helloworldarm Load Balanced Cluster
+1. Deploy Helloworldarm Load Balanced Cluster
 a.	git clone https://github.com/bignay2000/helloworldarm.git
 b.	cd helloworldarm
 c.	docker stack deploy -c docker-compose.yml helloworld
