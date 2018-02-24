@@ -16,8 +16,8 @@
     1. Add SSH and Wifi configuration files to Micro SD card
         1. https://howchoo.com/g/ndy1zte2yjn/how-to-set-up-wifi-on-your-raspberry-pi-without-ethernet
             1. Reinsert SD card into your computer
-            1. Create and empty **SSH** card  
-            1. Create **wpa_supplicant.conf** on the micro sd card
+            1. Create and empty **SSH** file  
+            1. Create **wpa_supplicant.conf** on the Micro SD card
 `country=US`
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
 `update_config=1`
@@ -43,7 +43,7 @@
     1. Connect your laptop to the wifi network
     1. Log into your raspberry pi via "ssh pi@raspberrypi" from your favorite terminal such as Putty
        1. Username:	pi
-       1. Password:        raspberry
+       1. Password:     raspberry
        1. Hostname:	raspberrypi.local
     1. Let's confirm the Raspberry Pi is online
        1. `ping -c 4 www.google.com`
