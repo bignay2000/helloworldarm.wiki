@@ -28,7 +28,6 @@
 >  psk="HIVEPIWIFIPASSWORD"
 >  key_mgmt=WPA-PSK
 > }
-
     1. Add USB Ethernet to your Raspberry Pi
         1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
         1. `vi config.txt` 
