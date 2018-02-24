@@ -30,7 +30,7 @@
 `}`
     1. Add USB Ethernet to your Raspberry PI
         1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
-        1. vi config.txt 
+        1. `vi config.txt` 
 dtoverlay=dwc2 on a new line, then save the file.
     1. open up the cmdline.txt. Be careful with this file, it is very picky with its formatting! Each parameter is seperated by a single space (it does not use newlines). Insert modules-load=dwc2,g_ether after rootwait. 
 1. Power on the Raspberry Pi
@@ -45,43 +45,43 @@ dtoverlay=dwc2 on a new line, then save the file.
        1. Password:        raspberry
        1. Hostname:	raspberrypi.local
     1. Let's confirm the Raspberry Pi is online
-       1. ping -c 4 www.google.com
+       1. `ping -c 4 www.google.com`
 1. Let's add software to the Raspberry Pi Zero W
     1. Switch user to root for software installation
-sudo -i
+`sudo -i`
     1. Update the aptitude software repository
-apt-get update
+`apt-get update`
     1. Upgrade Raspbian OS
-apt-get upgrade
+`apt-get upgrade`
     1. install vim
-apt-get install vim
+`apt-get install vim`
     1. Install the Python package manager
-apt-get install python-pip 
+`apt-get install python-pip `
     1. Install Docker
-curl -fsSL get.docker.com -o get-docker.sh
-sudo sh get-docker.sh
-sudo usermod -aG docker pi
+`curl -fsSL get.docker.com -o get-docker.sh`
+`sudo sh get-docker.sh`
+`sudo usermod -aG docker pi`
     1. Install docker-compose
-pip install docker-compose
+`pip install docker-compose`
     1. install git
-apt-get install git
+`apt-get install git`
     1. Reboot the Raspberry Pi (90 seconds)
-reboot
+`reboot`
     1. Confirm docker version
-docker --version
+`docker --version`
     1. Confirm docker-compose version
-docker-compose --version
+`docker-compose --version`
 1. Update the hostname and loopback adapter so your pi is unique on the network
     1. Switch user to root for software installation
-sudo -i
+`sudo -i`
     1. Edit Hostname
-vi /etc/hostname
+`vi /etc/hostname`
     1. Edit Hosts
-vi /etc/hosts
+`vi /etc/hosts`
     1. Reboot the Raspberry Pi (90 seconds)
 reboot
 1. Initialize Docker SWARM
-docker swarm init
+`docker swarm init`
 1. Deploy Helloworldarm Load Balanced Cluster
     1. git clone https://github.com/bignay2000/helloworldarm.git
     1. cd helloworldarm
