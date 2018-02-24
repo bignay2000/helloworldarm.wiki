@@ -32,7 +32,7 @@
     1. Add USB Ethernet to your Raspberry PI
         1. [https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a](https://gist.github.com/gbaman/975e2db164b3ca2b51ae11e45e8fd40a)
         1. `vi config.txt` 
-dtoverlay=dwc2 on a new line, then save the file.
+`dtoverlay=dwc2` on a new line, then save the file.
     1. open up the cmdline.txt. Be careful with this file, it is very picky with its formatting! Each parameter is seperated by a single space (it does not use newlines). Insert modules-load=dwc2,g_ether after rootwait. 
 1. Power on the Raspberry Pi
     1. Put the micro SD card into the PI zero
