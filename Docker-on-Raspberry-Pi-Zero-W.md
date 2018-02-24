@@ -49,27 +49,27 @@
        1. `ping -c 4 www.google.com`
 1. Let's add software to the Raspberry Pi Zero W
     1. Switch user to root for software installation
-`sudo -i`
+       1. `sudo -i`
     1. Update the aptitude software repository
-`apt-get update`
+       1. `apt-get update`
     1. Upgrade Raspbian OS
-`apt-get upgrade`
+       1. `apt-get upgrade`
     1. install vim
-`apt-get install vim`
+       1. `apt-get install vim`
     1. Install the Python package manager
-`apt-get install python-pip `
+       1. `apt-get install python-pip `
     1. Install Docker
-`curl -fsSL get.docker.com -o get-docker.sh`
-`sudo sh get-docker.sh`
-`sudo usermod -aG docker pi`
+       1. `curl -fsSL get.docker.com -o get-docker.sh`
+       1. `sudo sh get-docker.sh`
+       1. `sudo usermod -aG docker pi`
     1. Install docker-compose
-`pip install docker-compose`
+       1. `pip install docker-compose`
     1. install git
-`apt-get install git`
+       1. `apt-get install git`
     1. Reboot the Raspberry Pi (90 seconds)
-`reboot`
+       1. `reboot`
     1. Confirm docker version
-`docker --version`
+       1. `docker --version`
     1. Confirm docker-compose version
        1. `docker-compose --version`
 1. Update the hostname and loopback adapter so your pi is unique on the network
