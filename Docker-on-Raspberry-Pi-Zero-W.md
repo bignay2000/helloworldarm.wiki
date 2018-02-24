@@ -79,10 +79,12 @@ dtoverlay=dwc2 on a new line, then save the file.
     1. Edit Hosts
 `vi /etc/hosts`
     1. Reboot the Raspberry Pi (90 seconds)
-reboot
+`reboot`
 1. Initialize Docker SWARM
 `docker swarm init`
 1. Deploy Helloworldarm Load Balanced Cluster
     1. git clone https://github.com/bignay2000/helloworldarm.git
     1. cd helloworldarm
     1. docker stack deploy -c docker-compose.yml helloworld
+1. View helloworld in your webbroswer
+   1. http://raspberrypi.local
