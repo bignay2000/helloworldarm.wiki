@@ -71,18 +71,18 @@
     1. Confirm docker version
 `docker --version`
     1. Confirm docker-compose version
-`docker-compose --version`
+       1. `docker-compose --version`
 1. Update the hostname and loopback adapter so your pi is unique on the network
     1. Switch user to root for software installation
-`sudo -i`
+       1. `sudo -i`
     1. Edit Hostname
-`vi /etc/hostname`
+       1. `vi /etc/hostname`
     1. Edit Hosts
-`vi /etc/hosts`
+       1. `vi /etc/hosts`
     1. Reboot the Raspberry Pi (90 seconds)
-`reboot`
+       1. `reboot`
 1. Initialize Docker SWARM
-`docker swarm init`
+       1. `docker swarm init`
 1. Deploy Helloworldarm Load Balanced Cluster
     1. git clone https://github.com/bignay2000/helloworldarm.git
     1. cd helloworldarm
