@@ -82,7 +82,7 @@
     1. Reboot the Raspberry Pi (90 seconds)
        1. `reboot`
 1. Initialize Docker SWARM
-       1. `docker swarm init`
+    1. `docker swarm init`
 1. Deploy Helloworldarm Load Balanced Cluster
     1. `git clone https://github.com/bignay2000/helloworldarm.git`
     1. `cd helloworldarm`
